@@ -1,1 +1,1 @@
-Welcome to the seng371_project wiki!
+The scope of the project is to build a Patient Information System (PIS) for Medi-Spoon. The management system will streamline the process for creating, editing, and modifying various types of medical records dealt with by the organization. The types of records will include lab reports and patient diagnoses. The system will also facilitate communication between healthcare providers while ensuring the security and privacy of patient data.
