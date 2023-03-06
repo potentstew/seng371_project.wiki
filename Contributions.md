@@ -10,9 +10,24 @@ Seiya:<br>
 
 # A2
 Chris - <br>
+* 
+
 Kaiden - <br>
+* Set up Github Actions Pipeline using Vercel
+* Implement request for changes from clients
+   * Making minor modification to Requirements Document
+   * Help update Architecture (Mental Model)
+   * Update Patient List Interface Mockup design (to coincide with clients wants)
+* Add and update wiki ensuring pages have correct information and that everything looks clean 
+* Helped add comments to developers RD as clients and suggest changes that more suitably fit our needs
+
+
 Kyle - <br>
+* 
+
 Rick - <br>
+* 
+
 Seiya:<br>
 * Help setup GitHub Actions pipeline
 * Setup repository and initialize Next.js project
