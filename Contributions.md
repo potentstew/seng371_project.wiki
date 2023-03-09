@@ -34,7 +34,8 @@ Kyle - <br>
 * Reviewed the developers documentation and added to the request for changes
 
 Rick - <br>
-* 
+* Change the requirments Document 
+* Setup the PlayWright test env and created a automation test suite for the login page but having an issue for browser at this moment
 
 Seiya:<br>
 * Help setup GitHub Actions pipeline
