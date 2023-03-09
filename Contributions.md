@@ -10,7 +10,12 @@ Seiya:<br>
 
 # A2
 Chris - <br>
-* 
+* Wrote the code for the login page
+* Helped implement the request for changes from our clients
+   * Made minor modifications to the RD
+   * Helped with updating the architecture
+* Added comments to our Request for changes that would be sent to our developers
+
 
 Kaiden - <br>
 * Set up Github Actions Pipeline using Vercel
