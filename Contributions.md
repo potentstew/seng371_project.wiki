@@ -28,7 +28,10 @@ Kaiden - <br>
 
 
 Kyle - <br>
-* 
+* Fixed bugs on login page, audited code
+* Change the Requirements Document according to the Request For Changes from the clients
+* Added Docker and docker-compose for project build
+* Reviewed the developers documentation and added to the request for changes
 
 Rick - <br>
 * 
