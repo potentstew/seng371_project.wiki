@@ -1,16 +1,34 @@
-## **1. GitHub**
+# **1. GitHub**
 Use GitHub extensively for project management, issue tracker, documentation,  (Wiki), etc.
 Use GitHub Wiki extensively for tracking, and posting everything on it.
 
-## **2. Root Cause Analysis**
-Find out the cause and effect of why the clients asked for changes. Was the software of poor quality? If poor quality why? Was the performance low? if Yes why? etc. Try to find the real reason for changes in the software by clients. Use Root cause analysis and fishbone diagram.
+# **2. Root Cause Analysis**
 
-## **3. GQM**
+Following the request for changes we received from the clients, as well as the fishbone diagram we created from these requests for changes, it is clear that there were several defects that existed within the development process, in a variety of different categories, which will be discussed here.
+
+## **Requirement Errors**
+
+Starting off, it was clear that some of the requirements we created were less than ideal. Some requirements being ambiguous and hard to understand, it looked as though the clients were having a difficult time trying to follow our thought process, all though the requirements made sense to us, the developers, it was clear that these requirements were unclear to the clients.
+
+## **Unsuitable Design Decisions**
+
+For our initial design decisions, it was made evident by the client that our design mockup designs were mediocre. With various features that were mentioned in the requirements, such as a search bar functionality, it was not seen in these mockup designs. As well as this, the different pages were inconsistent from each other, and one of the pages was “claustrophobic and hard to read”.
+
+## **Diagrams/Architecture Issue**
+
+The architecture diagrams we created were also quite mediocre, with the clients needing clarification on a variety of different points within this diagram. These clarifications were needed, as the terms used were rather vague, and different components within the diagram having arrows pointing to different components, which led to more confusion on the client's end. 
+
+## **Environment Issue**
+
+## **Maintaining Issue**
+
+
+# **3. GQM**
 Use GQM for the Causes and effects found in Root Cause Analysis.
 Define Goal
 Quantify Goal with a Question
 A Metric to provide an answer
 
 
-## **4. Implement the Application 100%**
+# **4. Implement the Application 100%**
 The goal here is complete the development of your application. Make sure to complete the application 100%.
