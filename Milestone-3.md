@@ -20,7 +20,11 @@ The architecture diagrams we created were also quite mediocre, with the clients 
 
 ## **Environment Issue**
 
+Within the development team, some of us are unfamiliar with certain tools that we decided to use, and because of this the timeline of certain designs being implemented were extended slightly longer than anticipated. As well as this, with the initial configuration of our CI/CD pipeline, there were some unforeseen issues with the configuration of this within the Github actions, which also added a minor delay in the implementation of our designs within the application itself.
+
 ## **Maintaining Issue**
+
+Within the code itself, it can be seen that there is a lack of traceability to the original requirements and design specifications we sought out to implement. This leads to it making it more difficult to detect and correct a feature that the client may not be in agreeance with. As well as this, the absence of helpful comments in the code can lead to confusion within the development team on what an individual was originally trying to accomplish, or their thought process on implementing it.
 
 
 # **3. GQM**
