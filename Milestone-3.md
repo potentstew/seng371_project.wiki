@@ -6,6 +6,11 @@ Use GitHub Wiki extensively for tracking, and posting everything on it.
 
 Following the request for changes we received from the clients, as well as the fishbone diagram we created from these requests for changes, it is clear that there were several defects that existed within the development process, in a variety of different categories, which will be discussed here.
 
+## **Fishbone Diagram**
+
+![image](https://user-images.githubusercontent.com/55775163/226481380-a7cb7425-e09e-4526-b136-31924320fd95.png)
+
+
 ## **Requirement Errors**
 
 Starting off, it was clear that some of the requirements we created were less than ideal. Some requirements being ambiguous and hard to understand, it looked as though the clients were having a difficult time trying to follow our thought process, all though the requirements made sense to us, the developers, it was clear that these requirements were unclear to the clients.
