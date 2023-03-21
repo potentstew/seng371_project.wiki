@@ -6,6 +6,8 @@ The scope of the project is to build a Patient Information System (PIS) for Medi
 
 [[Milestone 2|https://github.com/kaidenrivett/seng371_project/wiki/Milestone-2]]
 
+[[Milestone 3|https://github.com/kaidenrivett/seng371_project/wiki/Milestone-3]]
+
 [[Continuous Integration and Deployment Tools|https://github.com/kaidenrivett/seng371_project/wiki/Continuous-Integration-and-Deployment-Tools]]
 
 [[Architecture|https://github.com/kaidenrivett/seng371_project/wiki/Architecture]]
