@@ -38,6 +38,18 @@ Define Goal
 Quantify Goal with a Question
 A Metric to provide an answer
 
+## **Conceptual Level (Goal)**
+
+The conceptual level of the GQM consists of either the Products, Processes, or Resources of the application
+
+## **Operational Level (Question)**
+
+The operational level of the GQM consists of a set of questions that are used to assess the goals previously mentioned in the Conceptual Level.
+
+## **Quantitative Level (Metric)**
+
+The quantitative level of the GQM consists of the sets of data that is used to answers the questions that have been stated in the previous section, Operational Level (Question).
+
 
 # **4. Implement the Application 100%**
 The goal here is complete the development of your application. Make sure to complete the application 100%.
