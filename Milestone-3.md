@@ -58,3 +58,7 @@ The quantitative level of the GQM consists of the sets of data that is used to a
 
 # **4. Implement the Application 100%**
 The goal here is complete the development of your application. Make sure to complete the application 100%.
+
+## **Video Demo**
+
+Include video demo of the application here
