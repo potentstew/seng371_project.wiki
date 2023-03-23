@@ -50,6 +50,11 @@ The operational level of the GQM consists of a set of questions that are used to
 
 The quantitative level of the GQM consists of the sets of data that is used to answers the questions that have been stated in the previous section, Operational Level (Question).
 
+## **GQM Table**
+
+<img width="487" alt="Screenshot 2023-03-23 at 9 14 12 AM" src="https://user-images.githubusercontent.com/55775163/227266722-10ca455a-fe01-411c-9a9a-e98db5253d1e.png">
+
+
 
 # **4. Implement the Application 100%**
 The goal here is complete the development of your application. Make sure to complete the application 100%.
