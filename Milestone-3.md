@@ -56,6 +56,15 @@ The quantitative level of the GQM consists of the sets of data that is used to a
 
 
 
+## **GQM Paradigm Diagram**
+
+<img width="1215" alt="Screenshot 2023-03-23 at 4 22 35 PM" src="https://user-images.githubusercontent.com/55775163/227385900-6ee8202d-2336-43f0-a4f9-26cf825fb17d.png">
+
+
+**PDF for better visibility**
+[GQM Paradigm.pdf](https://github.com/kaidenrivett/seng371_project/files/11057153/GQM.Paradigm.pdf)
+
+
 # **4. Implement the Application 100%**
 The goal here is complete the development of your application. Make sure to complete the application 100%.
 
