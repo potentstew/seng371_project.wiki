@@ -40,15 +40,45 @@ A Metric to provide an answer
 
 ## **Conceptual Level (Goal)**
 
-The conceptual level of the GQM consists of either the Products, Processes, or Resources of the application
+The conceptual level of the GQM consists of either the Products, Processes, or Resources of the application.
+
+Our goal: _**Improve effectiveness of specifications and requirements being made before implementation.**_
 
 ## **Operational Level (Question)**
 
 The operational level of the GQM consists of a set of questions that are used to assess the goals previously mentioned in the Conceptual Level.
 
+Our questions:
+
+Question Q1: _**What is the current process for developing specifications and requirements?**_
+
+Question Q2: _**Is the current performance satisfactory with the clients?**_
+
+Question Q3: _**Has the performance of the process been improving?**_
+
+Question Q4: _**What is the current request for changes processing speed?**_
+
+
 ## **Quantitative Level (Metric)**
 
 The quantitative level of the GQM consists of the sets of data that is used to answers the questions that have been stated in the previous section, Operational Level (Question).
+
+Our metrics:
+
+M1: _**Current average Cycle time**_ - "the time to change a software program and implement it in production"
+
+M2: _**Team Velocity**_ -  "internal measurement of the amount of work a team can tackle during a single milestone"
+
+M3: _**[ # of changes in client request / # total dev changes ] * 100**_
+
+M4: _**Subjective evaluation of the clients**_
+
+M5: _**% increase of Metric 3**_
+
+M6: _**Lead Time**_ - "the time to develop, design, and turn new software ideas into a final product"
+
+M7: _**Open and Close rates**_ - "measure the number of production issues that occurred and production teams solved in a period"
+
 
 ## **GQM Table**
 
