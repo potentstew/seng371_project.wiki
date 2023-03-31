@@ -122,6 +122,9 @@ M7: _**Open and Close rates**_ - "measure the number of production issues that o
 
 <img width="1215" alt="Screenshot 2023-03-23 at 4 22 35 PM" src="https://user-images.githubusercontent.com/55775163/227385900-6ee8202d-2336-43f0-a4f9-26cf825fb17d.png">
 
+<img width="1215" alt="Screenshot 2023-03-23 at 4 22 35 PM" src="https://user-images.githubusercontent.com/39444745/229005488-e2824af8-bd2e-43a2-968a-e9a49eed3f73.png">
+
+
 
 **PDF for better visibility**
 [GQM Paradigm.pdf](https://github.com/kaidenrivett/seng371_project/files/11057153/GQM.Paradigm.pdf)
