@@ -6,10 +6,6 @@ Use GitHub Wiki extensively for tracking, and posting everything on it.
 
 Following the request for changes we received from the clients, as well as the fishbone diagram we created from these requests for changes, it is clear that there were several defects that existed within the development process, in a variety of different categories, which will be discussed here.
 
-## **Fishbone Diagram (Overall)**
-
-![image](https://user-images.githubusercontent.com/55775163/226481380-a7cb7425-e09e-4526-b136-31924320fd95.png)
-
 
 
 ## **Fishbone Diagram 1**
