@@ -80,9 +80,12 @@ M6: _**Lead Time**_ - "the time to develop, design, and turn new software ideas 
 M7: _**Open and Close rates**_ - "measure the number of production issues that occurred and production teams solved in a period"
 
 
-## **GQM Table**
+## **GQM Tables**
 
 <img width="487" alt="Screenshot 2023-03-23 at 9 14 12 AM" src="https://user-images.githubusercontent.com/55775163/227266722-10ca455a-fe01-411c-9a9a-e98db5253d1e.png">
+
+<img width="487" alt="Screenshot 2023-03-23 at 9 14 12 AM" src="https://user-images.githubusercontent.com/39444745/228995284-27f64764-40af-465a-b9de-fed9c82c630f.png">
+
 
 
 
