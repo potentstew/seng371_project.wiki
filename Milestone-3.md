@@ -6,9 +6,38 @@ Use GitHub Wiki extensively for tracking, and posting everything on it.
 
 Following the request for changes we received from the clients, as well as the fishbone diagram we created from these requests for changes, it is clear that there were several defects that existed within the development process, in a variety of different categories, which will be discussed here.
 
-## **Fishbone Diagram**
+## **Fishbone Diagram (Overall)**
 
 ![image](https://user-images.githubusercontent.com/55775163/226481380-a7cb7425-e09e-4526-b136-31924320fd95.png)
+
+
+
+## **Fishbone Diagram 1**
+
+<img width="827" alt="Screenshot 2023-03-30 at 6 54 42 PM" src="https://user-images.githubusercontent.com/55775163/229003044-7689618e-0f0f-4d86-ad17-dda612a2863d.png">
+
+
+
+## **Fishbone Diagram 2**
+
+<img width="1016" alt="Screenshot 2023-03-30 at 6 55 28 PM" src="https://user-images.githubusercontent.com/55775163/229003153-84307bb2-7014-460c-a47e-6a170c78f663.png">
+
+
+## **Fishbone Diagram 3**
+
+<img width="818" alt="Screenshot 2023-03-30 at 6 55 46 PM" src="https://user-images.githubusercontent.com/55775163/229003197-85e1c13e-3f5d-4c1f-ac0e-2a49feb01352.png">
+
+
+## **Fishbone Diagram 4**
+
+<img width="871" alt="Screenshot 2023-03-30 at 6 56 04 PM" src="https://user-images.githubusercontent.com/55775163/229003231-5638a532-6f77-42fe-8c48-693888656565.png">
+
+## **Fishbone Diagram 5**
+
+<img width="1157" alt="Screenshot 2023-03-30 at 6 56 22 PM" src="https://user-images.githubusercontent.com/55775163/229003275-f176831f-173f-4dc9-a771-a0a7acb3f89f.png">
+
+
+
 
 
 ## **Requirement Errors**
