@@ -6,7 +6,9 @@ Use GitHub Wiki extensively for tracking, and posting everything on it.
 
 ## **Request for (20% to 30%) Changes**
 
-After meeting with Developers. Write up a request for changes document as clients for your developer Team. Work as a team and think about changes in detail for the developers. Make sure to send the Document to your developer team before the next lab. This should be a separate document from the requirement Document. Make sure the changes are with respect to functionalities and are feasible and not like changing of platform etc.
+The following link will redirect to our Request for Changes document.
+
+https://docs.google.com/document/d/1QJecRlyDhY3dR2vH5YjN_OnZ2HI7anzkFfrT7Rl4qE8/edit?usp=sharing
 
 ## **Finalize the Requirement Document**
 
