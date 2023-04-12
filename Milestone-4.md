@@ -30,7 +30,12 @@ Within our application we performed several different self adaptation methods wh
 
 ## **Maintain the development pipeline that supports Continuous Integration and Continuous Delivery (CI/CD)**
 
-Make sure you have used the tools in CI/CD for your project. The tools were open-ended you can pick any of the tools for CI/CD which support your project. Write a detailed description of the tools you have used for CI/CD, like how you Implemented them, how are they helping you with your project, Why using these specific tools instead of other similar tools etc.
+We are using GitHub Actions to manage our CI/CD pipeline integrated with Vercel, which is where our application will be deployed. Next.js, which is what we are using to develop our application, is made by Vercel so it integrates nicely with with the CI/CD tools that Vercel offers. Vercel offers seamless deployment with GitHub and also creates previews of the actual production application for each commit to a branch. It also generates a link for previews for pull and merge requests so we are able to actually see how the application looks before merging and deploying to production. Vercel also offers integration of automatic testing on every push so we will be creating unit tests which will be needed to pass for merges once the application is developed more. With these tools from Vercel, we are able to implement a CI/CD pipeline with our code that lives in GitHub and makes integration and deployment easier.
+
+Add diagram here
+
+
+
 
 ## **Implement the Application 100%**
 
