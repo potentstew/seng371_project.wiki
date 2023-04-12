@@ -16,6 +16,15 @@ Update the requirement document as developers after getting the request for chan
 
 Update the high-level architecture (Mental Model) for the application you made as a development team. This architecture must show the new changes asked by the Clients.
 
+<img width="686" alt="Screenshot 2023-04-12 at 10 43 14 AM" src="https://user-images.githubusercontent.com/55775163/231540256-44e04e10-1f9d-45e8-8013-2de1ca43edd6.png">
+
+
+
+
+
+
+
+
 ## **Software Self Adaptation**
 
 Write in detail about the creative ways you adapted the software self-adaptation in your applications.
