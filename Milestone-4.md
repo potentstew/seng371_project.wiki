@@ -22,14 +22,11 @@ Update the high-level architecture (Mental Model) for the application you made a
 Our Mental Model Architecture diagram has been updated with the clients request for changes. These changes include adding the ability to export data in CSV format, removing the external email notification system, and adding a UVic Subdomain.
 
 
-
-
-
-
-
 ## **Software Self Adaptation**
 
 Write in detail about the creative ways you adapted the software self-adaptation in your applications.
+
+Within our application we performed several different self adaptation methods which we believe to be valuable and useful for the clients. These changes include an update to the overall colour scheme of the application which is more in line with individuals that may suffer from color blindness. As well as this, we also added a search bar for the patient list page that allows for the user to quickly search for the patient they wish to find. 
 
 ## **Maintain the development pipeline that supports Continuous Integration and Continuous Delivery (CI/CD)**
 
