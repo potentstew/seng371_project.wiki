@@ -14,7 +14,9 @@ The following link will redirect to our Request for Changes document.
 
 ## **Finalize the Requirement Document**
 
-Update the requirement document as developers after getting the request for change in the requirement document from your Client Team. Make sure to capture all the needs of the client team and the new changes from the Client.
+The following link will redirect to our final Requirements Document.
+
+[Requirement Document](https://docs.google.com/document/d/1EE0PGItLM6OalIpNv0U7Qsyxs6WXQTovyDP8Vn2UcFc/edit)
 
 ## **Finalize the Architecture (Mental Model)**
 
