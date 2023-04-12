@@ -19,6 +19,8 @@ Update the high-level architecture (Mental Model) for the application you made a
 <img width="686" alt="Screenshot 2023-04-12 at 10 43 14 AM" src="https://user-images.githubusercontent.com/55775163/231540256-44e04e10-1f9d-45e8-8013-2de1ca43edd6.png">
 
 
+Our Mental Model Architecture diagram has been updated with the clients request for changes. These changes include adding the ability to export data in CSV format, removing the external email notification system, and adding a UVic Subdomain.
+
 
 
 
