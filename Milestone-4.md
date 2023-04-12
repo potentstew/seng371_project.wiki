@@ -8,7 +8,7 @@ Use GitHub Wiki extensively for tracking, and posting everything on it.
 
 The following link will redirect to our Request for Changes document.
 
-[Request for Changes Document](https://docs.google.com/document/d/1QJecRlyDhY3dR2vH5YjN_OnZ2HI7anzkFfrT7Rl4qE8/edit?usp=sharing)
+[Request for Changes Document](https://docs.google.com/document/d/1ur3JOkCqIhm7W6VjR2Zchf6RG0R_ctYaOTS0-pvVIv8/edit)
 
 
 
